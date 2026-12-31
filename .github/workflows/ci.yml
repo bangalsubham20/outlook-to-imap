@@ -95,6 +95,7 @@ jobs:
   build:
     name: build
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     needs: [lts, test, image]
     # Without always() this job is skipped when a leg fails, and a skipped required check does
     # not block a merge.
